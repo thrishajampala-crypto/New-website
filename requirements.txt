@@ -1,3 +1,5 @@
-flask
+streamlit
+google-generativeai
+pandas
 python-dotenv
-openai
+fpdf
